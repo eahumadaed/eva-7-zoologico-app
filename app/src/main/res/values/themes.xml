@@ -1,0 +1,13 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.EvaluacionFinal" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/zoo_primary</item>
+        <item name="colorPrimaryVariant">@color/zoo_primary_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/zoo_secondary</item>
+        <item name="colorSecondaryVariant">@color/zoo_secondary</item>
+        <item name="colorOnSecondary">@color/zoo_text</item>
+        <item name="android:windowBackground">@color/zoo_background</item>
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+        <item name="android:navigationBarColor">@color/zoo_background</item>
+    </style>
+</resources>

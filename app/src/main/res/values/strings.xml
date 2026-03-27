@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Zoologico App EVA 7</string>
+    <string name="welcome_title">Zoologico App EVA 7</string>
+    <string name="welcome_subtitle">Proyecto integrador M7 con MVVM, Room, Retrofit, testing y un flujo completo de bienvenida, catalogo, detalle y contacto.</string>
+    <string name="welcome_button">Explorar animales</string>
+    <string name="list_title">Animales destacados</string>
+    <string name="list_empty">No hay animales cargados aun. Intenta sincronizar nuevamente.</string>
+    <string name="list_refresh">Actualizar catalogo</string>
+    <string name="detail_title">Detalle del animal</string>
+    <string name="detail_about">Descripcion</string>
+    <string name="detail_fun_facts">Datos curiosos</string>
+    <string name="detail_foods">Comidas favoritas</string>
+    <string name="detail_predators">Predadores naturales</string>
+    <string name="detail_contact_cta">Ir al formulario de contacto</string>
+    <string name="detail_status">Estado de conservacion</string>
+    <string name="detail_lifespan">Esperanza de vida</string>
+    <string name="detail_weight">Peso promedio</string>
+    <string name="detail_height">Altura promedio</string>
+    <string name="generic_error">Ocurrio un error. Intenta nuevamente.</string>
+    <string name="email_subject">Informacion sobre: %1$s</string>
+    <string name="email_body">Solicito mas informacion sobre el o los Zoologicos dentro de Chile que tienen un %1$s. Me gustaria realizar una reserva para visitarlo junto a mi familia.</string>
+    <string name="contact_title">Formulario de contacto</string>
+    <string name="contact_intro">Completa tus datos para pedir una visita o informacion sobre %1$s.</string>
+    <string name="contact_name">Nombre completo</string>
+    <string name="contact_email">Correo electronico</string>
+    <string name="contact_message">Mensaje</string>
+    <string name="contact_button">Enviar solicitud por correo</string>
+    <string name="contact_prefill_message">Hola, quiero coordinar una visita para conocer a %1$s junto a mi familia.</string>
+    <string name="toolbar_back">Volver</string>
+    <string name="loading">Cargando...</string>
+</resources>

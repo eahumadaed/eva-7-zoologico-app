@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="zoo_primary">#2D6A4F</color>
+    <color name="zoo_primary_dark">#1B4332</color>
+    <color name="zoo_secondary">#DDA15E</color>
+    <color name="zoo_background">#F4F8F1</color>
+    <color name="zoo_surface">#FFFFFFFF</color>
+    <color name="zoo_text">#163020</color>
+    <color name="zoo_text_soft">#5D7866</color>
+    <color name="zoo_divider">#D6E3D6</color>
+    <color name="zoo_badge">#E9F5EC</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
